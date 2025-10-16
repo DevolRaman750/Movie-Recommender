@@ -22,6 +22,8 @@ def recommend(selected_movie_name):
     for movie in recommended_movies:
         st.write(movie)
 
+    return recommended_movies,recommended_posters
+
 def fetch_poster(movie_id):
     url = "https://api.themoviedb.org/3/movie/{}?api_key=YOUR_API_KEY"
     response = requests.get(url.format(movie_id))
